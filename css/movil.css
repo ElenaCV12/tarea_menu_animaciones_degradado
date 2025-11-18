@@ -1,0 +1,442 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: helvetica;
+  font-size: 16px;
+  line-height: 24px;
+  color: #333;
+}
+
+.ancho {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.centrar {
+  text-align: center;
+}
+
+/* --- CONTENEDOR 1 (HEADER SUPERIOR) --- */
+.contenedor1 {
+  background-color: #272727;
+  width: 100%;
+  color: white;
+  font-size: 14px;
+  padding: 10px 0;
+}
+
+.subcontenedor1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.info span {
+  margin-right: 15px;
+}
+
+.redes nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.redes nav ul li {
+  margin-left: 18px;
+}
+
+/* --- SECCIÓN 1 (BANNER PRINCIPAL) --- */
+.seccion1 {
+  position: relative;
+  background-image: url(../imagenes/slide-1.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contenedor2 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 25px 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.logo i {
+  color: #FFD43B;
+  font-size: 30px;
+  margin-right: 10px;
+}
+
+.logo p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+}
+
+.submenu ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.submenu li {
+  margin-left: 25px;
+}
+
+.submenu a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.submenu i {
+  font-size: 0.8em;
+}
+
+.submenu a.color1 {
+  color: #FFD43B;
+}
+
+.icono1 {
+  margin-left: 30px;
+}
+
+.icono1 a {
+  color: white;
+  font-size: 16px;
+}
+
+.contenido {
+  padding-top: 250px;
+  padding-bottom: 200px;
+  text-align: center;
+  color: white;
+}
+
+.contenido h1 {
+  font-size: 70px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.contenido p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.contenido .btn1 {
+  background-color: #FFD43B;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+/* --- SECCIÓN DE SERVICIOS (CONTENEDOR 3) --- */
+.titulos {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-top: 60px;
+}
+
+.titulos h1 {
+  font-size: 36px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #333;
+}
+
+.titulo-linea {
+  width: 40px;
+  height: 4px;
+  background-color: #FFD43B;
+  margin-bottom: 10px;
+}
+
+.contenedor3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas en desktop */
+  gap: 30px;
+  padding-bottom: 60px;
+  padding-left: 20px; /* Añadido para mejor espaciado en móviles */
+  padding-right: 20px; /* Añadido para mejor espaciado en móviles */
+}
+
+.rectangulos {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  text-align: left;
+  background-color: white;
+  padding: 10px;
+}
+
+
+.circulo {
+  width: 90px;
+  height: 90px;
+  background-color: #FFD43B;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.circulo i {
+  font-size: 36px;
+  color: white;
+}
+
+.textito h3 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  color: #777;
+}
+
+.textito p {
+  font-size: 14px;
+  color: #666;
+  line-height: 24px;
+}
+
+/* --- SECCIÓN NUESTRA HISTORIA (CONTENEDOR 4) --- */
+.contenedor4 {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  box-sizing: border-box;
+}
+
+.subcontenedor2 {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.subcontenedor2 p {
+  font-size: 16px;
+  color: #555;
+  line-height: 24px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.btn2 {
+  background-color: #FFD43B;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s;
+}
+
+.btn2:hover {
+  background-color: #e6c700;
+}
+
+.imagen1 {
+  flex: 1.2;
+  max-width: 50%;
+}
+
+.imagen1 figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: #333;
+  width: 100%;
+  height: 80px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* ========================================================================= */
+/* ADAPTACIONES MÓVILES                         */
+/* ========================================================================= */
+
+/* Tabletas (Max 992px) */
+@media (max-width: 992px) {
+    
+    /* Ocultar el menú de navegación para mostrar un ícono de hamburguesa (si lo tienes implementado en HTML) */
+    .submenu {
+        display: none;
+    }
+    
+    /* Ajuste de contenedor de la barra superior */
+    .subcontenedor1 {
+        justify-content: center;
+        padding: 0 10px;
+    }
+
+    /* Ajuste de los elementos de información para que se apilen */
+    .info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Reducción de tamaño del banner principal */
+    .contenido {
+        padding-top: 150px;
+        padding-bottom: 100px;
+    }
+    
+    .contenido h1 {
+        font-size: 50px;
+    }
+    
+    /* Servicios (3 columnas a 2 columnas) */
+    .contenedor3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    /* Historia (Contenedor 4) */
+    .contenedor4 {
+        flex-direction: column; /* Apilar la imagen y el texto */
+        padding: 20px 0;
+    }
+    
+    .subcontenedor2 {
+        padding-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .imagen1 {
+        max-width: 100%;
+    }
+    
+}
+
+
+/* Móviles (Max 768px, como se ve en la imagen) */
+@media (max-width: 768px) {
+    
+    .ancho {
+        padding: 0 15px; /* Añadir padding horizontal para evitar que el contenido toque los bordes */
+    }
+
+    /* Ocultar la barra superior completa si lo deseas, o ajustarla para solo mostrar el logo/redes */
+    .contenedor1 {
+        display: none; /* Ocultamos la barra superior para un look más limpio en móvil */
+    }
+
+    /* Ajuste de la navegación principal (contenedor2) */
+    .contenedor2 {
+        padding: 15px 15px;
+        justify-content: space-between;
+    }
+    
+    /* Reducción de tamaño de fuente del logo */
+    .logo p {
+        font-size: 20px;
+    }
+
+    /* Contenido principal (Banner) */
+    .contenido {
+        padding-top: 100px;
+        padding-bottom: 80px;
+    }
+
+    .contenido h1 {
+        font-size: 36px;
+    }
+    
+    .contenido p {
+        font-size: 16px;
+    }
+
+    /* Títulos de sección */
+    .titulos {
+        padding-top: 40px;
+        margin-bottom: 20px;
+    }
+    
+    .titulos h1 {
+        font-size: 28px;
+    }
+
+    /* Servicios (De 2 columnas a 1 columna - diseño de la imagen) */
+    .contenedor3 {
+        grid-template-columns: 1fr; /* Columna única */
+        gap: 15px;
+        padding-bottom: 40px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    /* Historia (Contenedor 4) - Asegurando que no hay margen horizontal excesivo */
+    .contenedor4 {
+        margin: 20px auto;
+        padding: 0;
+    }
+    
+    /* Asegurar que el texto del contenido de la historia ocupa el ancho completo */
+    .subcontenedor2 {
+        padding: 0 15px 20px 15px;
+    }
+    
+    /* Footer */
+    footer {
+        height: 60px;
+    }
+    
+    /* Ocultar elementos adicionales si el espacio es muy limitado */
+    .icono1 {
+        display: none;
+    }
+
+}
